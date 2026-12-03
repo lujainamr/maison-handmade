@@ -7,7 +7,7 @@ Maison handmade
 ## 
 ### project description: 
 
-Maison Handmade is a handmade crochet brand that offers unique, handcrafted products, including crochet dolls, flowers, baby accessories, and personalized gifts.
+Maison Handmade is an online handmade crochet brand that offers unique, handcrafted products, including crochet dolls, flowers, baby accessories, and personalized gifts.
 
 Our graduation project aims to develop and implement a practical digital marketing plan  to increase brand awareness, improve social media engagement, attract potential customers, and generate more sales.
 
