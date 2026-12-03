@@ -21,7 +21,6 @@ Our goal is to help Maison Handmade strengthen its online presence, build a loya
 ### 👥 project team: 
 
 1.Lujain Amr Abdulaziz :
-
 team leader,
 business analysis,
 social media management,
