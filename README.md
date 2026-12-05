@@ -46,8 +46,7 @@ Audience Targeting & Budget Allocation
 ## Work Plan:  
 brief → Situation Analysis → Objectives & KPIs → Strategy (STP,buyer persona , value proposition ) → Tactics (content calendar & media plan) → recommendations / next steps
 
-## kpis:
-OBJECTIVES & KPIs
+## OBJECTIVES & KPIs:
 
 Objective 01: Brand Awareness
 Strengthen Maison's brand presence and increase its visibility among the target audience over 90 days.
