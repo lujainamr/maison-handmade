@@ -70,7 +70,8 @@ Generate more potential customers and turn social media interest into actual pur
 MEDIA TEST METRICS (14-day Meta Ads test)
 - In Ads Manager: reach, impressions, CTR, cost per conversation
 - In our own log: unique qualified inquiries, confirmed orders, cost per confirmed order
-
+  
+## project links:
 
 facebook : https://www.facebook.com/share/1FuYpCtsu9/
 
