@@ -43,7 +43,34 @@ Audience Targeting & Budget Allocation
 ## Instructor name: Basma ezzat 
 
 
-## Work Plan:  brief → Situation Analysis → Objectives & KPIs → Strategy (STP,buyer persona , value proposition ) → Tactics (content calendar & media plan) → recommendations / next steps
+## Work Plan:  
+brief → Situation Analysis → Objectives & KPIs → Strategy (STP,buyer persona , value proposition ) → Tactics (content calendar & media plan) → recommendations / next steps
+
+## kpis:
+OBJECTIVES & KPIs
+
+Objective 01: Brand Awareness
+Strengthen Maison's brand presence and increase its visibility among the target audience over 90 days.
+- Instagram followers: 119 → 250
+- Monthly accounts reached: 57 → 1,000
+- Posting frequency: Irregular → 5 posts/week
+
+Objective 02: Audience Engagement
+Build a more active and engaged community by encouraging meaningful interactions with the brand.
+- Monthly interactions: 16 → 100
+- Non-follower interaction share: 10% → 30%
+- Interactive Stories: 0 → 2/week
+
+Objective 03: Customer Acquisition & Sales
+Generate more potential customers and turn social media interest into actual purchases while encouraging customer retention.
+- Monthly DM inquiries: 0 → 30
+- DM-to-order conversion rate: Not tracked → 25%+
+- Confirmed orders/month: 0 → 8
+- Returning customers: Not tracked → At least 2
+
+MEDIA TEST METRICS (14-day Meta Ads test)
+- In Ads Manager: reach, impressions, CTR, cost per conversation
+- In our own log: unique qualified inquiries, confirmed orders, cost per confirmed order
 
 
 facebook : https://www.facebook.com/share/1FuYpCtsu9/
