@@ -45,5 +45,10 @@ Audience Targeting & Budget Allocation
 
 ## Work Plan:  brief → Situation Analysis → Objectives & KPIs → Strategy (STP,buyer persona , value proposition ) → Tactics (content calendar & media plan) → recommendations / next steps
 
+
+facebook : https://www.facebook.com/share/1FuYpCtsu9/
+instagram: https://www.instagram.com/maison._handmade?xtok=eTl6cG4xMTJ3ajZz
+tiktok: https://www.tiktok.com/@maison._handmade?_r=1&_t=ZS-9BGEYZc91qq
+
 ## google drive :https://drive.google.com/drive/folders/10VPpXObBUgBMPZq91ueTNeLi6rYvhR7M?usp=sharing
 
